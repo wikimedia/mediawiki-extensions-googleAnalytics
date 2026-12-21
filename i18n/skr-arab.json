@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"googleanalytics-desc": "کھوج کیتے MediaWiki صفحیاں وچ Google Universal Analytics (اتے/یا ٻئے ویب تجزیاتی) سکرپٹ شامل کریندے",
+	"action-noanalytics": "ویب تجزیات نگرانی توں مستثنیٰ ہووو",
+	"right-noanalytics": "ویب تجزیے دی کھوج توں مستثنیٰ ہووو"
+}
